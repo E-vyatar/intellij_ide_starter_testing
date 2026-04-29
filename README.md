@@ -1,0 +1,1 @@
+# intellij_ide_starter_testing
